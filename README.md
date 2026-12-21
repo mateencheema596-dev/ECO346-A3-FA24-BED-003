@@ -55,7 +55,7 @@ The colour scale is capped at 20%; darker-than-scale values are shown by the arr
 **2.2**
 see the figures folder.
 **2.3**
-When a map shades whole countries, the bigger shapes naturally catch your eye. Web Mercator stretches places far from the equator, so their values seem to matter more than they should. Equal Earth keeps areas in proportion, so each colour takes up a fair share of space based on land size. Land size still tells you nothing about how much electricity a country produces, though. (Europe here includes all of Russia.)
+A choropleth should use Equal Earth.When a map shades whole countries, the bigger shapes naturally catch your eye. Web Mercator stretches places far from the equator, so their values seem to matter more than they should. Equal Earth keeps areas in proportion, so each colour takes up a fair share of space based on land size. Land size still tells you nothing about how much electricity a country produces, though. (Europe here includes all of Russia.)
 
 ## Question 3: Mapping change
 
@@ -71,10 +71,6 @@ Sequential palette.
 
 
 **3.3**
-I chose a sequential palette because the change is essentially one-directional: of 169 mapped countries, 148 rose, 20 were unchanged and only 1 fell .i.e.Slovakia. A diverging palette centred on zero, scaled to the data's limits as in the script, would have given half its colours to that tiny fall. Slovakia would appear deep red, suggesting a dramatic decline, while all the increases would be squeezed into the blue half.
+I chose a sequential palette because the change is essentially one-directional: of 169 mapped countries, 148 rose, 20 were unchanged and only 1 fell (Slovakia). A diverging palette centred on zero, scaled to the data's limits as in the script, would have given half its colours to that tiny fall. Slovakia would appear deep red, suggesting a dramatic decline, while all the increases would be squeezed into the blue half.
 ## Bonus: Dorling cartogram
-
-The cartogram shows how many people live under each solar share. India, China and Pakistan become prominent, while large, sparsely populated Russia, Canada and Australia shrink. Small, crowded European countries become easier to see. The area-based map lets land size, not population, dominate the impression.
-
-Note: circles cover map units with 2023 WDI population (Taiwan and the Falkland Islands have none). Gray circles have no solar data.
-
+The Question 1 map sizes countries by land, so it hides how many people live behind each colour. The cartogram shows that India (1.44 billion, 6%) and China (1.41 billion, 6.2%) dominate, with modest solar shares. Populous Nigeria (0.3%) and Indonesia (0.2%) barely use solar, while Russia (0.2%) shrinks sharply. Many of the darkest, high-share countries are small circles, so high solar shares are less representative of where most people live.
